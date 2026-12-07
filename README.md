@@ -13,19 +13,28 @@
 
 ## Screenshots
 
-| Storefront | Product Page |
-|---|---|
-| ![Home](<img width="1465" height="836" alt="home" src="https://github.com/user-attachments/assets/4285710e-e019-4eca-bfef-148c691be8dc" />
-) | ![Product](<img width="1469" height="829" alt="product" src="https://github.com/user-attachments/assets/991d281c-76f5-47cd-897b-a72ef408256c" />
-) |
-
-| Cart & Checkout | Admin Dashboard |
-|---|---|
-| ![Cart](<img width="672" height="831" alt="cart" src="https://github.com/user-attachments/assets/2d72dcfc-c222-4c7d-b3d1-c4f5993ceee9" />
-) | ![Admin](<img width="1207" height="738" alt="admin" src="https://github.com/user-attachments/assets/83ff2baa-ed25-4609-9f63-83f30f72d8d5" />
-) |
-
----
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Storefront</b><br><br>
+      <img src="https://github.com/user-attachments/assets/4285710e-e019-4eca-bfef-148c691be8dc" alt="Storefront" width="100%">
+    </td>
+    <td align="center" width="50%">
+      <b>Product Page</b><br><br>
+      <img src="https://github.com/user-attachments/assets/991d281c-76f5-47cd-897b-a72ef408256c" alt="Product Page" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <b>Cart</b><br><br>
+      <img src="https://github.com/user-attachments/assets/2d72dcfc-c222-4c7d-b3d1-c4f5993ceee9" alt="Cart" width="60%">
+    </td>
+    <td align="center" width="50%" valign="top">
+      <b>Admin Dashboard</b><br><br>
+      <img src="https://github.com/user-attachments/assets/83ff2baa-ed25-4609-9f63-83f30f72d8d5" alt="Admin Dashboard" width="100%">
+    </td>
+  </tr>
+</table>
 
 ## Features
 
