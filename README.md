@@ -15,11 +15,15 @@
 
 | Storefront | Product Page |
 |---|---|
-| ![Home](screenshots/home.png) | ![Product](screenshots/product.png) |
+| ![Home](<img width="1465" height="836" alt="home" src="https://github.com/user-attachments/assets/4285710e-e019-4eca-bfef-148c691be8dc" />
+) | ![Product](<img width="1469" height="829" alt="product" src="https://github.com/user-attachments/assets/991d281c-76f5-47cd-897b-a72ef408256c" />
+) |
 
 | Cart & Checkout | Admin Dashboard |
 |---|---|
-| ![Cart](screenshots/cart.png) | ![Admin](screenshots/admin.png) |
+| ![Cart](<img width="672" height="831" alt="cart" src="https://github.com/user-attachments/assets/2d72dcfc-c222-4c7d-b3d1-c4f5993ceee9" />
+) | ![Admin](<img width="1207" height="738" alt="admin" src="https://github.com/user-attachments/assets/83ff2baa-ed25-4609-9f63-83f30f72d8d5" />
+) |
 
 ---
 
